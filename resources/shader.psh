@@ -1,0 +1,10 @@
+#version 150 core
+
+uniform sampler2D tex;
+in vec2 uv;
+out vec4 colour;
+
+void main()
+{
+    colour = texture(tex, uv);
+}

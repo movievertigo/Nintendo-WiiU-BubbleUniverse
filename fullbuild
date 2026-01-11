@@ -1,0 +1,15 @@
+rm -r build
+mkdir build
+cd build
+mkdir content
+/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-cmake ../
+make VERBOSE=1 && \
+wsl ../tools/glslcompiler.elf -ps ../resources/shader.psh -vs ../resources/shader.vsh -o content/shader.gsh && \
+wuhbtool BubbleUniverse.rpx BubbleUniverse.wuhb \
+  --name="Bubble Universe" \
+  --short-name="Bubble Universe" \
+  --author="Movie Vertigo" \
+  --icon="../resources/icon.png" \
+  --tv-image="../resources/splash-tv.png" \
+  --drc-image="../resources/splash-drc.png" \
+  --content="content/"

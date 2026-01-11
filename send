@@ -1,0 +1,1 @@
+curl -T build/BubbleUniverse.wuhb ftp://192.168.0.159/fs/vol/external01/wiiu/apps/

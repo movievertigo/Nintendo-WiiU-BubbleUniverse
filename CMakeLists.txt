@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(BubbleUniverse CXX)
+string(REPLACE "-O2" "-O3" CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE}")
+add_executable(BubbleUniverse main.cpp)
+wut_create_rpx(BubbleUniverse)
